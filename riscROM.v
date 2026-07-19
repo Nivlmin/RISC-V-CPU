@@ -1,3 +1,7 @@
-module riscROM (addr, instruction, renb)
+module riscROM (addr, instruction, renb);
 
-  input wire 
+  input logic [31:0] addr;
+  input logic renb;
+  output logic [31:0] instruction;
+
+  
