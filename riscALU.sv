@@ -1,1 +1,1 @@
-module riscALU(
+module riscALU(SrcA, SrcB, 
